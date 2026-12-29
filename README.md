@@ -9,7 +9,8 @@ coverage. Format validation uses the official
 
 Reusable **[GitHub Action](.github/actions/judg3d-gate/README.md)** on `main` ·
 [copy-paste workflow](examples/github-action/README.md) ·
-[tester guide](docs/launch/tester-guide.md)
+[tester guide](docs/launch/tester-guide.md) ·
+[project page](https://ovictorlab.com/en/projects/judg3d)
 
 **0.2.0** is this source (CLI, MCP, local app, `compare`, `fix`).
 **[0.1.0](https://www.npmjs.com/package/judg3d)** is the last published npm set
